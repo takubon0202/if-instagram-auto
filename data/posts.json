@@ -2,7 +2,7 @@
   "metadata": {
     "version": "3.0",
     "total_posts": 327,
-    "last_updated": "2026-11-30T04:05:27.338553",
+    "last_updated": "2026-11-30T15:21:59.789162",
     "categories": [
       "announcement",
       "development",
@@ -16,7 +16,7 @@
     {
       "id": "20261130_announcement",
       "post_id": "20261130_announcement",
-      "created_at": "2026-11-30T04:05:27",
+      "created_at": "2026-11-30T15:21:59",
       "datetime": "2026-11-30T09:00:00+09:00",
       "type": "carousel",
       "category": "announcement",
@@ -244,7 +244,7 @@
         "reason": "announcementカテゴリの優先ルールに基づいて選択"
       },
       "status": "published",
-      "research_date": "2026-11-30T04:05:06",
+      "research_date": "2026-11-30T15:21:38",
       "engagement": {
         "likes": 0,
         "comments": 0,
