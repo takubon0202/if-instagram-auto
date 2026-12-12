@@ -2,7 +2,7 @@
   "metadata": {
     "version": "3.0",
     "total_posts": 339,
-    "last_updated": "2026-12-12T13:01:38.024299",
+    "last_updated": "2026-12-12T22:46:21.061631",
     "categories": [
       "announcement",
       "development",
@@ -16,7 +16,7 @@
     {
       "id": "20261212_activity",
       "post_id": "20261212_activity",
-      "created_at": "2026-12-12T13:01:38",
+      "created_at": "2026-12-12T22:46:21",
       "datetime": "2026-12-12T09:00:00+09:00",
       "type": "carousel",
       "category": "activity",
@@ -229,21 +229,21 @@
       ],
       "highlight": "活動報告",
       "staff": {
-        "name": "井上陽斗",
+        "name": "藤本陽向",
         "role": "講師",
         "specialties": [
           "プログラミング",
-          "ゲーム開発"
+          "ロボット"
         ],
-        "caption_text": "井上陽斗（講師）"
+        "caption_text": "藤本陽向（講師）"
       },
       "staff_selection": {
-        "staff_id": "inoue_haruto",
+        "staff_id": "fujimoto_hinata",
         "image_type": "casual",
         "reason": "activityカテゴリの優先ルールに基づいて選択"
       },
       "status": "published",
-      "research_date": "2026-12-12T13:01:18",
+      "research_date": "2026-12-12T22:46:01",
       "engagement": {
         "likes": 0,
         "comments": 0,
