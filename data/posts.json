@@ -2,7 +2,7 @@
   "metadata": {
     "version": "3.0",
     "total_posts": 343,
-    "last_updated": "2026-12-16T08:43:03.057204",
+    "last_updated": "2026-12-16T13:59:36.368130",
     "categories": [
       "announcement",
       "development",
@@ -16,7 +16,7 @@
     {
       "id": "20261216_development",
       "post_id": "20261216_development",
-      "created_at": "2026-12-16T08:43:03",
+      "created_at": "2026-12-16T13:59:36",
       "datetime": "2026-12-16T09:00:00+09:00",
       "type": "carousel",
       "category": "development",
@@ -230,21 +230,21 @@
       ],
       "highlight": "開発物",
       "staff": {
-        "name": "井上陽斗",
+        "name": "加賀屋結眞",
         "role": "講師",
         "specialties": [
-          "プログラミング",
-          "ゲーム開発"
+          "AI",
+          "Webアプリ開発"
         ],
-        "caption_text": "井上陽斗（講師）"
+        "caption_text": "加賀屋結眞（講師）"
       },
       "staff_selection": {
-        "staff_id": "inoue_haruto",
+        "staff_id": "kagaya_yuma",
         "image_type": "teaching",
         "reason": "developmentカテゴリの優先ルールに基づいて選択"
       },
       "status": "published",
-      "research_date": "2026-12-16T08:42:43",
+      "research_date": "2026-12-16T13:59:17",
       "engagement": {
         "likes": 0,
         "comments": 0,
